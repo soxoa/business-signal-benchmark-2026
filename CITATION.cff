@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these aggregate data, please cite this release and the source report."
+title: "2026 Business Signal Benchmark"
+type: dataset
+authors:
+  - name: "Soxoa LLC"
+version: "2026.07.20"
+date-released: "2026-07-20"
+url: "https://soxoa.com/research/2026-business-signal-benchmark"
+license: CC-BY-4.0
+abstract: "Aggregate first-party findings from 25,220 AI answers, 1,943 website scans, and 1,253 B2B buying signals."
+keywords:
+  - AI visibility
+  - website tracking
+  - B2B buying signals
+  - benchmark

@@ -1,0 +1,8 @@
+snapshot_date,metric,value,unit,definition
+2026-07-19,ai_answers,25220,answers,AI answers included in the source report sample
+2026-07-19,local_leaderboards,1261,leaderboards,Local category-by-city leaderboards assembled from sampled answers
+2026-07-19,distinct_businesses,8299,businesses,Distinct businesses appearing in the sampled corpus
+2026-07-19,trades,21,trades,Local service trades represented in the sample
+2026-07-19,cities,40,cities,U.S. cities represented in the sample
+2026-07-19,average_leader_share,24,percent,Average share of sampled answers in which the leading business for a leaderboard appeared
+2026-07-19,businesses_appearing_in_one_city,91,percent,Share of distinct businesses that appeared in only one sampled city

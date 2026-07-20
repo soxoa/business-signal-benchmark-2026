@@ -1,0 +1,8 @@
+snapshot_date,metric,value,unit,definition
+2026-07-19,public_market_signals,1253,signals,Public market events retained as signals in the source report sample
+2026-07-19,watched_companies,806,companies,Companies watched during the source report snapshot
+2026-07-19,companies_with_signal,459,companies,Watched companies with at least one retained signal
+2026-07-19,companies_with_multiple_signal_types,129,companies,Companies with at least two distinct retained signal types
+2026-07-19,multi_type_share_among_signaled_companies,28.1,percent,Share of companies with a signal that showed at least two signal types
+2026-07-19,hiring_funding_product_signals,970,signals,Hiring funding and product-launch signals combined
+2026-07-19,hiring_funding_product_share,77.4,percent,Share of all retained signals represented by hiring funding and product launches
