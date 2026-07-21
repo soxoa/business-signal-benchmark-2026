@@ -2,13 +2,13 @@
 
 Open aggregate data behind Soxoa's **2026 Business Signal Benchmark**, published July 20, 2026.
 
+[Browse the citation-ready data portal](https://soxoa.github.io/business-signal-benchmark-2026/) or read the [full Soxoa benchmark report](https://soxoa.com/research/2026-business-signal-benchmark).
+
 The release summarizes three separate first-party snapshots operated by Soxoa LLC:
 
 - [MentionedOn](https://mentioned-on.com/) — AI visibility for local businesses
 - [RegSentry](https://regsentry.com/) — pre-consent website tracker scanning
 - [Intakra](https://intakra.com/) — cited B2B buying signals
-
-Read the full analysis and limitations in the [Soxoa benchmark report](https://soxoa.com/research/2026-business-signal-benchmark).
 
 ## Headline findings
 
