@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2026 Business Signal Benchmark — Open Aggregate Data</title>
+    <meta
+      name="description"
+      content="Download the open aggregate data, methodology, and citation files behind Soxoa's 2026 benchmark of AI visibility, website tracking, and B2B buying signals."
+    />
+    <link rel="canonical" href="https://soxoa.github.io/business-signal-benchmark-2026/" />
+    <meta property="og:title" content="2026 Business Signal Benchmark — Open Aggregate Data" />
+    <meta
+      property="og:description"
+      content="Three independent aggregate datasets covering AI visibility, website tracking, and B2B buying signals."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://soxoa.github.io/business-signal-benchmark-2026/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "2026 Business Signal Benchmark aggregate data",
+        "description": "Three independent aggregate datasets covering AI visibility, pre-consent website tracking observations, and public B2B buying signals.",
+        "url": "https://soxoa.github.io/business-signal-benchmark-2026/",
+        "sameAs": [
+          "https://github.com/soxoa/business-signal-benchmark-2026",
+          "https://soxoa.com/research/2026-business-signal-benchmark"
+        ],
+        "datePublished": "2026-07-20",
+        "dateModified": "2026-07-20",
+        "creator": { "@type": "Organization", "name": "Soxoa LLC", "url": "https://soxoa.com/" },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "distribution": [
+          { "@type": "DataDownload", "name": "MentionedOn aggregate summary", "encodingFormat": "text/csv", "contentUrl": "https://soxoa.github.io/business-signal-benchmark-2026/data/mentioned-on-summary.csv" },
+          { "@type": "DataDownload", "name": "RegSentry aggregate summary", "encodingFormat": "text/csv", "contentUrl": "https://soxoa.github.io/business-signal-benchmark-2026/data/regsentry-summary.csv" },
+          { "@type": "DataDownload", "name": "Intakra aggregate summary", "encodingFormat": "text/csv", "contentUrl": "https://soxoa.github.io/business-signal-benchmark-2026/data/intakra-summary.csv" }
+        ]
+      }
+    </script>
+    <style>
+      :root { color-scheme: dark; --bg: #07111f; --panel: #0e1b2e; --text: #edf5ff; --muted: #a9b8cb; --line: #263b55; --accent: #67e8c2; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: radial-gradient(circle at 80% 0, #17345d 0, var(--bg) 40rem); color: var(--text); }
+      main { width: min(960px, calc(100% - 2rem)); margin: 0 auto; padding: 5rem 0; }
+      .eyebrow { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+      h1 { max-width: 760px; margin: .5rem 0 1rem; font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1.02; letter-spacing: -.045em; }
+      h2 { margin-top: 3.5rem; font-size: 1.5rem; }
+      p { max-width: 760px; color: var(--muted); }
+      a { color: var(--accent); }
+      .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2rem 0 3rem; }
+      .button { display: inline-block; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .65rem; background: rgba(14, 27, 46, .85); font-weight: 750; text-decoration: none; }
+      .button.primary { background: var(--accent); color: #052119; border-color: var(--accent); }
+      .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .card { padding: 1.25rem; border: 1px solid var(--line); border-radius: .9rem; background: rgba(14, 27, 46, .82); }
+      .card strong { display: block; font-size: 1.1rem; }
+      .metric { display: block; margin: .8rem 0 .25rem; font-size: 2rem; font-weight: 850; }
+      .card p { margin: 0; font-size: .92rem; }
+      table { width: 100%; border-collapse: collapse; background: rgba(14, 27, 46, .82); }
+      th, td { padding: .9rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+      th { color: var(--accent); }
+      .note { margin-top: 2rem; padding: 1rem 1.25rem; border-left: 3px solid var(--accent); background: rgba(14, 27, 46, .7); }
+      footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); }
+      @media (max-width: 720px) { main { padding-top: 3rem; } .cards { grid-template-columns: 1fr; } table { font-size: .85rem; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="eyebrow">Open aggregate data · Published July 20, 2026</div>
+        <h1>2026 Business Signal Benchmark</h1>
+        <p>
+          A citation-ready release of three separate first-party snapshots operated by
+          <a href="https://soxoa.com/">Soxoa LLC</a>. Download the CSV summaries, inspect the
+          methodology, or read the full benchmark analysis.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://soxoa.com/research/2026-business-signal-benchmark">Read the full report</a>
+          <a class="button" href="https://github.com/soxoa/business-signal-benchmark-2026">View source on GitHub</a>
+          <a class="button" href="METHODOLOGY.md">Read methodology</a>
+        </div>
+      </header>
+
+      <section class="cards" aria-label="Dataset summaries">
+        <article class="card">
+          <strong><a href="https://mentioned-on.com/">MentionedOn</a></strong>
+          <span class="metric">25,220</span>
+          <p>AI answers sampled for local-business visibility.</p>
+        </article>
+        <article class="card">
+          <strong><a href="https://regsentry.com/">RegSentry</a></strong>
+          <span class="metric">1,943</span>
+          <p>Completed website tracking scans.</p>
+        </article>
+        <article class="card">
+          <strong><a href="https://intakra.com/">Intakra</a></strong>
+          <span class="metric">1,253</span>
+          <p>Public B2B market signals observed.</p>
+        </article>
+      </section>
+
+      <h2>Download the aggregate summaries</h2>
+      <table>
+        <thead><tr><th>Dataset</th><th>Selected finding</th><th>Download</th><th>Source report</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>MentionedOn</td>
+            <td>The average leaderboard leader appeared in 24% of sampled answers.</td>
+            <td><a href="data/mentioned-on-summary.csv">CSV</a></td>
+            <td><a href="https://mentioned-on.com/state-of-ai-search">State of AI Search</a></td>
+          </tr>
+          <tr>
+            <td>RegSentry</td>
+            <td>1,106 sites (57%) loaded at least one tracker before the scanner observed a consent choice.</td>
+            <td><a href="data/regsentry-summary.csv">CSV</a></td>
+            <td><a href="https://regsentry.com/state-of-website-tracking">State of Website Tracking</a></td>
+          </tr>
+          <tr>
+            <td>Intakra</td>
+            <td>Hiring, funding, and product-launch activity represented 77.4% of observed signals.</td>
+            <td><a href="data/intakra-summary.csv">CSV</a></td>
+            <td><a href="https://intakra.com/state-of-buying-signals">State of Buying Signals</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <aside class="note">
+        <strong>Scope matters.</strong> These are three independent aggregate datasets. They were not joined at the
+        company, website, or respondent level. The release contains no raw customer records, personal data, or
+        row-level site results. RegSentry observations are technical scan results, not legal conclusions.
+      </aside>
+
+      <footer>
+        Aggregate data and documentation are available under <a href="LICENSE">CC BY 4.0</a>.
+        Cite Soxoa LLC and link to the <a href="https://soxoa.com/research/2026-business-signal-benchmark">benchmark report</a>.
+      </footer>
+    </main>
+  </body>
+</html>
