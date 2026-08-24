@@ -1,9 +1,10 @@
 {
   "name": "soxoa-2026-business-signal-benchmark",
   "title": "2026 Business Signal Benchmark",
-  "description": "Aggregate first-party findings from MentionedOn, RegSentry, and Intakra, published by Soxoa LLC.",
-  "version": "2026.07.20",
+  "description": "Aggregate first-party findings from MentionedOn and Intakra, published by Soxoa LLC.",
+  "version": "2026.08.24",
   "created": "2026-07-20",
+  "updated": "2026-08-24",
   "homepage": "https://soxoa.com/research/2026-business-signal-benchmark",
   "licenses": [
     {
@@ -16,12 +17,6 @@
     {
       "name": "mentioned-on-summary",
       "path": "data/mentioned-on-summary.csv",
-      "format": "csv",
-      "mediatype": "text/csv"
-    },
-    {
-      "name": "regsentry-summary",
-      "path": "data/regsentry-summary.csv",
       "format": "csv",
       "mediatype": "text/csv"
     },

@@ -6,13 +6,13 @@
     <title>2026 Business Signal Benchmark — Open Aggregate Data</title>
     <meta
       name="description"
-      content="Download the open aggregate data, methodology, and citation files behind Soxoa's 2026 benchmark of AI visibility, website tracking, and B2B buying signals."
+      content="Download the open aggregate data, methodology, and citation files behind Soxoa's 2026 benchmark of AI visibility and B2B buying signals."
     />
     <link rel="canonical" href="https://soxoa.github.io/business-signal-benchmark-2026/" />
     <meta property="og:title" content="2026 Business Signal Benchmark — Open Aggregate Data" />
     <meta
       property="og:description"
-      content="Three independent aggregate datasets covering AI visibility, website tracking, and B2B buying signals."
+      content="Two independent aggregate datasets covering AI visibility and B2B buying signals."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://soxoa.github.io/business-signal-benchmark-2026/" />
@@ -21,20 +21,19 @@
         "@context": "https://schema.org",
         "@type": "Dataset",
         "name": "2026 Business Signal Benchmark aggregate data",
-        "description": "Three independent aggregate datasets covering AI visibility, pre-consent website tracking observations, and public B2B buying signals.",
+        "description": "Two independent aggregate datasets covering AI visibility and public B2B buying signals.",
         "url": "https://soxoa.github.io/business-signal-benchmark-2026/",
         "sameAs": [
           "https://github.com/soxoa/business-signal-benchmark-2026",
           "https://soxoa.com/research/2026-business-signal-benchmark"
         ],
         "datePublished": "2026-07-20",
-        "dateModified": "2026-07-20",
+        "dateModified": "2026-08-24",
         "creator": { "@type": "Organization", "name": "Soxoa LLC", "url": "https://soxoa.com/" },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "isAccessibleForFree": true,
         "distribution": [
           { "@type": "DataDownload", "name": "MentionedOn aggregate summary", "encodingFormat": "text/csv", "contentUrl": "https://soxoa.github.io/business-signal-benchmark-2026/data/mentioned-on-summary.csv" },
-          { "@type": "DataDownload", "name": "RegSentry aggregate summary", "encodingFormat": "text/csv", "contentUrl": "https://soxoa.github.io/business-signal-benchmark-2026/data/regsentry-summary.csv" },
           { "@type": "DataDownload", "name": "Intakra aggregate summary", "encodingFormat": "text/csv", "contentUrl": "https://soxoa.github.io/business-signal-benchmark-2026/data/intakra-summary.csv" }
         ]
       }
@@ -52,7 +51,7 @@
       .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2rem 0 3rem; }
       .button { display: inline-block; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .65rem; background: rgba(14, 27, 46, .85); font-weight: 750; text-decoration: none; }
       .button.primary { background: var(--accent); color: #052119; border-color: var(--accent); }
-      .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
       .card { padding: 1.25rem; border: 1px solid var(--line); border-radius: .9rem; background: rgba(14, 27, 46, .82); }
       .card strong { display: block; font-size: 1.1rem; }
       .metric { display: block; margin: .8rem 0 .25rem; font-size: 2rem; font-weight: 850; }
@@ -68,10 +67,10 @@
   <body>
     <main>
       <header>
-        <div class="eyebrow">Open aggregate data · Published July 20, 2026</div>
+        <div class="eyebrow">Open aggregate data · Published July 20, 2026 · Revised August 24, 2026</div>
         <h1>2026 Business Signal Benchmark</h1>
         <p>
-          A citation-ready release of three separate first-party snapshots operated by
+          A citation-ready release of two separate first-party snapshots operated by
           <a href="https://soxoa.com/">Soxoa LLC</a>. Download the CSV summaries, inspect the
           methodology, or read the full benchmark analysis.
         </p>
@@ -87,11 +86,6 @@
           <strong><a href="https://mentioned-on.com/">MentionedOn</a></strong>
           <span class="metric">25,220</span>
           <p>AI answers sampled for local-business visibility.</p>
-        </article>
-        <article class="card">
-          <strong><a href="https://regsentry.com/">RegSentry</a></strong>
-          <span class="metric">1,943</span>
-          <p>Completed website tracking scans.</p>
         </article>
         <article class="card">
           <strong><a href="https://intakra.com/">Intakra</a></strong>
@@ -111,12 +105,6 @@
             <td><a href="https://mentioned-on.com/state-of-ai-search">State of AI Search</a></td>
           </tr>
           <tr>
-            <td>RegSentry</td>
-            <td>1,106 sites (57%) loaded at least one tracker before the scanner observed a consent choice.</td>
-            <td><a href="data/regsentry-summary.csv">CSV</a></td>
-            <td><a href="https://regsentry.com/state-of-website-tracking">State of Website Tracking</a></td>
-          </tr>
-          <tr>
             <td>Intakra</td>
             <td>Hiring, funding, and product-launch activity represented 77.4% of observed signals.</td>
             <td><a href="data/intakra-summary.csv">CSV</a></td>
@@ -126,9 +114,8 @@
       </table>
 
       <aside class="note">
-        <strong>Scope matters.</strong> These are three independent aggregate datasets. They were not joined at the
-        company, website, or respondent level. The release contains no raw customer records, personal data, or
-        row-level site results. RegSentry observations are technical scan results, not legal conclusions.
+        <strong>Scope matters.</strong> These are two independent aggregate datasets. They were not joined at the
+        business or company level. The release contains no raw customer records, personal data, or row-level results.
       </aside>
 
       <footer>

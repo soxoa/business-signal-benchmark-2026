@@ -1,9 +1,0 @@
-snapshot_date,metric,value,unit,definition
-2026-07-19,completed_scans,1943,sites,Completed website scans in the source report sample
-2026-07-19,sites_with_preconsent_finding,1106,sites,Sites loading at least one detected tracking technology before the scanner observed a consent choice
-2026-07-19,affected_share,57,percent,Share of completed scans with at least one pre-consent finding
-2026-07-19,total_findings,2511,findings,Detected pre-consent tracking-technology findings across the sample
-2026-07-19,average_findings_per_affected_site,2.3,findings,Mean findings among sites with at least one finding
-2026-07-19,sites_with_three_or_more_findings,351,sites,Affected sites producing at least three findings
-2026-07-19,sites_with_meta_pixel,458,sites,Sites on which Meta Pixel was observed under the scan conditions
-2026-07-19,meta_pixel_full_sample_share,24,percent,Approximate share of the full scan sample on which Meta Pixel was observed

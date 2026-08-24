@@ -4,13 +4,12 @@ title: "2026 Business Signal Benchmark"
 type: dataset
 authors:
   - name: "Soxoa LLC"
-version: "2026.07.20"
-date-released: "2026-07-20"
+version: "2026.08.24"
+date-released: "2026-08-24"
 url: "https://soxoa.com/research/2026-business-signal-benchmark"
 license: CC-BY-4.0
-abstract: "Aggregate first-party findings from 25,220 AI answers, 1,943 website scans, and 1,253 B2B buying signals."
+abstract: "Aggregate first-party findings from 25,220 AI answers and 1,253 B2B buying signals."
 keywords:
   - AI visibility
-  - website tracking
   - B2B buying signals
   - benchmark
